@@ -1,0 +1,102 @@
+* [33m4a8d13d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Test push
+* [33m519d7b0[m From opol columns patient record
+* [33mf653362[m From Opol UPD
+* [33m5b673d3[m Opol Res UPD patient prof
+* [33m83a6c70[m Full ui change done staff
+* [33m3cd96f3[m Doctor Consult UPD view
+* [33mf658dff[m Updated
+* [33m4fe4dee[m Doctor ui UPD
+* [33m0f6acb3[m Receptionist UPD UI
+* [33m35ee8d9[m Updated laboratory
+* [33m242fdb5[m UI UPD ADMIN V1
+* [33mac404ce[m gg
+* [33m16873b6[m V1.0.10 TTS UPD + Queue pos Fix
+* [33mbe09ffc[m V1.0.8 : Session fix
+* [33m6a7fc18[m UPD V1.0.8 : Pagintation bug fixed 2
+* [33m60a4e4b[m UPD V1.0.8 : Pagintation Bug Fix
+* [33m7da92da[m UPD V1.0.8 : Pagintation bug fix
+* [33m32178be[m Bug fixes: incomp
+* [33maed5cbb[m Fix bug sa patient records
+* [33m96bfd87[m Lab Update + Lab service
+* [33mfd477f7[m Fix bug lab
+* [33m1dd557a[m UPD Build V1.0.7
+* [33mca7c69e[m Netinfo upD :V1.0.6
+* [33me13f826[m V1.0.4 Appintment Request UPD
+* [33m95a6118[m V1.0.4 UPD: Patient appoitnmetns fix:
+* [33m16d5d2b[m V1.0.3
+* [33m2b96556[m FCM Pusher Bug ufix
+* [33maf48ebf[m Minor fix for dependents queue
+* [33m3cbe251[m Full Web + Patient
+* [33mfcfbaec[m Patient Messaging UPD
+* [33m4c73a24[m Patient Messaging Rt
+* [33me6bb508[m Patient Route Booking upd
+* [33mfe73ae2[m  Full web : Patient appointmetn upd
+* [33m4672df5[m Full web : Queue n appoitnemnt backend upd for patient
+* [33m187320c[m Full web : Mobile cont tweak
+* [33m1223f52[m Full Web upd
+* [33m66ce6d8[m Web Full V9
+* [33m6ea945e[m Full Web V8
+* [33m4f3accf[m Web Full V6
+* [33m837849a[m Full web v5
+* [33md08c1ce[m Full web v4
+* [33mb2d509c[m Full web v3
+* [33m9a6856d[m Full web v2
+* [33md19808f[m Full web
+* [33m0aa8e77[m Web backed full
+* [33mf6ce464[m Doctor full upd + Lab print bug fix
+[31m|[m * [33m745d4bb[m[33m ([m[1;32mclean-updates-backup[m[33m, [m[1;32mbackup-before-removing-2-bad-commits[m[33m)[m Doctor full upd + Lab print bug fix
+[31m|[m * [33m975ba77[m Doctor Full upd + Lab prints bug fix
+[31m|[m[31m/[m  
+* [33m76c89db[m UPDATED FIX
+[32m|[m * [33mb3cb379[m[33m ([m[1;35mrefs/stash[m[33m)[m On main: lab print fix (pre-pull backup)
+[32m|[m[32m/[m[34m|[m 
+[32m|[m * [33m91411e8[m index on main: b863919 Doctor upd
+[32m|[m[32m/[m  
+* [33mb863919[m Doctor upd
+* [33m7398563[m Full receptionist
+* [33m59c4171[m Session bug fix v2
+* [33mc42781c[m Session bug fix
+* [33m505d35c[m UI UPD : Full receptionist upd
+* [33m84cdaad[m Recept UI upds
+* [33m1f7e8a7[m Receptionist + doctor bugs fix
+* [33m1d1aba1[m Admin Notif + Link prof upd
+* [33m29c88e3[m Service addition : def supply
+* [33m2ce5a41[m User management upd + email upd
+*   [33m8bd79c5[m New updated
+[35m|[m[36m\[m  
+[35m|[m * [33mcbd2be7[m Fix file name case for InventoryItem.php
+[35m|[m * [33mb6636f6[m Capitalization
+[35m|[m * [33mc059fe6[m Capitalization
+[35m|[m * [33m6f6aca2[m Lab inventory bug + Reverb Auth fix
+* [36m|[m [33m740ddb8[m Bago na gi add
+[36m|[m[36m/[m  
+* [33m5712e6d[m Full admin upd
+* [33m30c866f[m inventory transaction and other fix in lab,xray,ultra
+* [33m856afaa[m New Inventory
+* [33mab76143[m Barangay filter UPD
+* [33m0a14877[m gi update nako
+* [33mf2b3a92[m Statistics UPD + Report
+* [33m541faf1[m geo barangay upd + statistics report
+* [33m768f6f5[m Encryption + rbac
+* [33m2c2b1d8[m Rate limiter upd
+* [33m2fe55c7[m update UI
+* [33m741027b[m Consultation + Lab flow complete [ Vitals Model ]
+* [33me1a4f0b[m Web Backend Parreno - Complete
+* [33m3f012be[m Treasury Feature added
+* [33m6212b72[m Completed Merged
+* [33m84a8ca2[m Notif UPD
+* [33m38e850a[m Merge 99%
+* [33maf870e9[m Lab Merged Complete
+* [33m3b1b7fb[m Merge : Consultation > Lab Flow
+* [33m33ec44e[m Some updates unfinished
+* [33m456d9fc[m Lab queue + ui update
+* [33m69eacbd[m Doctor ui upd
+* [33md923277[m queue types upd: triage staff done
+* [33maa3d3c3[m vitals realign> triage_staff not done
+* [33ma0bcdaf[m recept 80% done
+* [33m256493e[m Recept Booking app
+* [33mf61dc53[m Med Cat
+* [33mc331c46[m updated
+* [33md7135f2[m minor ui fix
+* [33m2164f84[m DB + UI UPD
+* [33m060081f[m first commit

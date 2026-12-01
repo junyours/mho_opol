@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+
+    --color-slate-100: oklch(0.945 0.008 252); /* stock 0.968 0.007 247.896 */
+    --color-line: oklch(
+        0.869 0.022 252.894
+    ); /* the tier border-slate-100 was meant to be */
+    --color-slate-200: oklch(0.8 0.026 252.5); /* stock 0.929 0.013 255.508 */
+    --color-slate-300: oklch(0.72 0.03 253); /* stock 0.869 0.022 252.894 */
+    --color-slate-400: oklch(0.6 0.036 257); /* stock 0.704 0.04 256.788 */
+
+    
+    --color-canvas: #f1f3f2; /* page background */
+    --color-card: #ffffff; /* cards / surfaces */
+    --color-ink: #0f1a15; /* primary text */
+    --color-mute: #64748b; /* secondary text */
+    --color-hairline: #e6ebe8; /* card borders + dividers */
+    --color-brand: #16a34a; /* primary green */
+    --color-brand-bright: #22c55e; /* green accent (focus rings, role label) */
+    --color-brand-soft: #e8f7ee; /* green tint fill */
+    --color-danger: #ef4444; /* badge red */
+  
+    --color-sidebar: #0f3a28; /* base - deep forest green */
+    --color-sidebar-hover: #1a4d36; /* raised / hover fill */
+    --color-sidebar-ink: #a9c6b3; /* nav text - soft sage */
+    --color-sidebar-label: #74a189; /* group labels + quiet icons */
+    --color-sidebar-accent: #4ade80; /* bright accents (role label, focus rings) */
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+* {
+    scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.show-scrollbar {
+    scrollbar-width: auto;
+}
+
+.show-scrollbar::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+.show-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.45);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+.show-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Styled horizontal scrollbar for card carousels (services, prescriptions, etc.) */
+.scrollbar-ui-x {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(22, 163, 74, 0.55) rgba(220, 252, 231, 0.7);
+}
+
+.scrollbar-ui-x::-webkit-scrollbar {
+    width: 0;
+    height: 7px;
+}
+
+.scrollbar-ui-x::-webkit-scrollbar-track {
+    background: rgba(220, 252, 231, 0.7);
+    border-radius: 999px;
+}
+
+.scrollbar-ui-x::-webkit-scrollbar-thumb {
+    background: rgba(22, 163, 74, 0.55);
+    border-radius: 999px;
+    border: 2px solid rgba(220, 252, 231, 0.7);
+    background-clip: content-box;
+}
+
+.scrollbar-ui-x::-webkit-scrollbar-thumb:hover {
+    background: rgba(22, 163, 74, 0.85);
+    border: 2px solid rgba(220, 252, 231, 0.7);
+    background-clip: content-box;
+}
+
+/* Global cursor pointer logic */
+@layer base {
+    button, 
+    html [type="button"], 
+    input[type="submit"], 
+    input[type="reset"] {
+        cursor: pointer;
+    }
+
+    /* Optional: Shows a "not-allowed" cursor if a button is disabled */
+    button:disabled,
+    html [type="button"]:disabled,
+    input[type="submit"]:disabled {
+        cursor: not-allowed;
+    }
+}
+
+@media (max-width: 767px) {
+    body.mobile-sidebar-open {
+        overflow: hidden;
+    }
+
+    #main-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #main-content > * {
+        min-width: 0;
+    }
+
+    #main-content table {
+        display: block;
+        width: max-content;
+        min-width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+    }
+
+    #main-content table::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    #main-content table::-webkit-scrollbar-thumb {
+        background: rgba(100, 116, 139, 0.45);
+        border-radius: 999px;
+    }
+
+    #main-content :is(img, video, canvas) {
+        max-width: 100%;
+    }
+
+    #main-content :is(input, select, textarea) {
+        max-width: 100%;
+    }
+}

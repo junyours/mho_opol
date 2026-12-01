@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-11-03T20:13:36.054Z",
+  "model": "eleven_multilingual_v2",
+  "output_format": "mp3_44100_128",
+  "voices": {
+    "ceb": "3YMJvGH8HlrOcHJkHNKl",
+    "en": null
+  },
+  "total": 216,
+  "recorded": 14,
+  "clips": [
+    {
+      "file": "assets/audio/queue/ceb/ceb_consultation.mp3",
+      "lang": "ceb",
+      "id": "consultation",
+      "text": "Consultation"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_laboratory.mp3",
+      "lang": "ceb",
+      "id": "laboratory",
+      "text": "Laboratory"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_number_lead.mp3",
+      "lang": "ceb",
+      "id": "number_lead",
+      "text": "ikaw naa sa"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_line.mp3",
+      "lang": "ceb",
+      "id": "line",
+      "text": "sa linya"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_turn.mp3",
+      "lang": "ceb",
+      "id": "turn",
+      "text": "turno na nimo. Palihog adto na."
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_skipped.mp3",
+      "lang": "ceb",
+      "id": "skipped",
+      "text": "nalaktawan kadiyot ang imong puwesto sa linya ug tawagon ka pag-usab."
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_on_hold.mp3",
+      "lang": "ceb",
+      "id": "on_hold",
+      "text": "gi-hold kadiyot ang imong puwesto sa linya."
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_unqueued.mp3",
+      "lang": "ceb",
+      "id": "un_queued",
+      "text": "wala ka sa queue."
+    },
+    {
+      "file": "assets/audio/queue/en/en_unqueued.mp3",
+      "lang": "en",
+      "id": "un_queued",
+      "text": "you are not in the queue."
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_sample.mp3",
+      "lang": "ceb",
+      "id": "sample",
+      "text": "Naka-on na ang tingog sa queue."
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_place_001.mp3",
+      "lang": "ceb",
+      "id": "place_001",
+      "text": "una"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_place_002.mp3",
+      "lang": "ceb",
+      "id": "place_002",
+      "text": "ika-duha"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_place_003.mp3",
+      "lang": "ceb",
+      "id": "place_003",
+      "text": "ika-tulo"
+    },
+    {
+      "file": "assets/audio/queue/ceb/ceb_place_004.mp3",
+      "lang": "ceb",
+      "id": "place_004",
+      "text": "ika-upat"
+    }
+  ]
+}
